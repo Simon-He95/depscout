@@ -1,0 +1,7 @@
+{
+  "name": "pkg-b",
+  "version": "0.0.1",
+  "devDependencies": {
+    "is-odd": "^3.0.0"
+  }
+}

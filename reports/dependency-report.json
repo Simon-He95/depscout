@@ -1,0 +1,1396 @@
+{
+  "duplicateVersions": {
+    "@babel/generator": [
+      "7.27.5",
+      "7.28.3"
+    ],
+    "@babel/parser": [
+      "7.27.5",
+      "7.28.4"
+    ],
+    "@babel/types": [
+      "7.27.6",
+      "7.28.4"
+    ],
+    "@eslint-community/eslint-utils": [
+      "4.6.1",
+      "4.7.0"
+    ],
+    "@eslint/core": [
+      "0.13.0",
+      "0.14.0",
+      "0.15.0"
+    ],
+    "@eslint/plugin-kit": [
+      "0.2.8",
+      "0.3.2"
+    ],
+    "@humanwhocodes/retry": [
+      "0.3.0",
+      "0.4.2"
+    ],
+    "@jridgewell/gen-mapping": [
+      "0.3.13",
+      "0.3.8"
+    ],
+    "@jridgewell/trace-mapping": [
+      "0.3.25",
+      "0.3.31"
+    ],
+    "@nodelib/fs.scandir": [
+      "2.1.4",
+      "2.1.5"
+    ],
+    "@nodelib/fs.stat": [
+      "2.0.4",
+      "2.0.5"
+    ],
+    "@nodelib/fs.walk": [
+      "1.2.6",
+      "1.2.8"
+    ],
+    "@typescript-eslint/scope-manager": [
+      "8.31.0",
+      "8.34.0"
+    ],
+    "@typescript-eslint/types": [
+      "8.31.0",
+      "8.34.0"
+    ],
+    "@typescript-eslint/typescript-estree": [
+      "8.31.0",
+      "8.34.0"
+    ],
+    "@typescript-eslint/utils": [
+      "8.31.0",
+      "8.34.0"
+    ],
+    "@typescript-eslint/visitor-keys": [
+      "8.31.0",
+      "8.34.0"
+    ],
+    "ansi-regex": [
+      "5.0.1",
+      "6.0.1"
+    ],
+    "ansi-styles": [
+      "4.3.0",
+      "6.2.1"
+    ],
+    "ansis": [
+      "3.17.0",
+      "4.1.0"
+    ],
+    "argparse": [
+      "1.0.10",
+      "2.0.1"
+    ],
+    "brace-expansion": [
+      "1.1.11",
+      "2.0.1"
+    ],
+    "cac": [
+      "6.7.12",
+      "6.7.14"
+    ],
+    "chalk": [
+      "4.1.2",
+      "5.3.0"
+    ],
+    "confbox": [
+      "0.1.8",
+      "0.2.2"
+    ],
+    "cross-spawn": [
+      "7.0.3",
+      "7.0.6"
+    ],
+    "debug": [
+      "4.3.4",
+      "4.4.0",
+      "4.4.1"
+    ],
+    "emoji-regex": [
+      "8.0.0",
+      "9.2.2"
+    ],
+    "esbuild": [
+      "0.14.38",
+      "0.18.20"
+    ],
+    "escape-string-regexp": [
+      "1.0.5",
+      "4.0.0",
+      "5.0.0"
+    ],
+    "eslint-compat-utils": [
+      "0.5.1",
+      "0.6.5"
+    ],
+    "eslint-visitor-keys": [
+      "3.4.3",
+      "4.2.0"
+    ],
+    "espree": [
+      "10.3.0",
+      "9.6.1"
+    ],
+    "fast-glob": [
+      "3.2.11",
+      "3.3.2"
+    ],
+    "get-tsconfig": [
+      "4.10.0",
+      "4.7.2"
+    ],
+    "glob-parent": [
+      "5.1.2",
+      "6.0.2"
+    ],
+    "globals": [
+      "14.0.0",
+      "15.15.0",
+      "16.2.0"
+    ],
+    "ignore": [
+      "5.3.2",
+      "7.0.5"
+    ],
+    "is-fullwidth-code-point": [
+      "3.0.0",
+      "4.0.0"
+    ],
+    "js-yaml": [
+      "3.14.1",
+      "4.1.0"
+    ],
+    "jsesc": [
+      "3.0.2",
+      "3.1.0"
+    ],
+    "kleur": [
+      "3.0.3",
+      "4.1.4"
+    ],
+    "local-pkg": [
+      "0.4.1",
+      "1.1.1"
+    ],
+    "micromatch": [
+      "4.0.4",
+      "4.0.5"
+    ],
+    "mimic-fn": [
+      "2.1.0",
+      "4.0.0"
+    ],
+    "minimatch": [
+      "3.1.2",
+      "7.4.6",
+      "9.0.5"
+    ],
+    "ms": [
+      "2.1.2",
+      "2.1.3"
+    ],
+    "nanoid": [
+      "3.3.4",
+      "3.3.7"
+    ],
+    "onetime": [
+      "5.1.2",
+      "6.0.0"
+    ],
+    "path-key": [
+      "3.1.1",
+      "4.0.0"
+    ],
+    "picomatch": [
+      "2.3.0",
+      "2.3.1",
+      "4.0.2"
+    ],
+    "pkg-types": [
+      "1.3.1",
+      "2.1.0"
+    ],
+    "postcss": [
+      "8.4.13",
+      "8.4.35"
+    ],
+    "readdirp": [
+      "3.6.0",
+      "4.1.2"
+    ],
+    "resolve-from": [
+      "4.0.0",
+      "5.0.0"
+    ],
+    "semver": [
+      "7.3.7",
+      "7.7.1",
+      "7.7.2"
+    ],
+    "string-argv": [
+      "0.3.1",
+      "0.3.2"
+    ],
+    "string-width": [
+      "4.2.3",
+      "5.1.2"
+    ],
+    "strip-ansi": [
+      "6.0.1",
+      "7.0.1"
+    ],
+    "tslib": [
+      "2.7.0",
+      "2.8.1"
+    ],
+    "which": [
+      "1.3.1",
+      "2.0.2"
+    ],
+    "wrap-ansi": [
+      "7.0.0",
+      "8.1.0"
+    ],
+    "yaml": [
+      "1.10.2",
+      "2.3.1",
+      "2.8.0"
+    ]
+  },
+  "ghostDependencies": [
+    "express",
+    "lodash",
+    "vue"
+  ],
+  "duplicateDeclaredDeps": [],
+  "used": [
+    "child_process",
+    "depcheck",
+    "dotenv",
+    "express",
+    "fs",
+    "lodash",
+    "path",
+    "picocolors",
+    "vitest",
+    "vue",
+    "yaml"
+  ],
+  "usedSrc": [
+    "child_process",
+    "depcheck",
+    "dotenv",
+    "fs",
+    "path",
+    "picocolors",
+    "yaml"
+  ],
+  "usedTest": [
+    "express",
+    "fs",
+    "lodash",
+    "path",
+    "vitest",
+    "vue"
+  ],
+  "declared": [
+    "@antfu/eslint-config",
+    "@sxzz/prettier-config",
+    "@types/node",
+    "bumpp",
+    "depcheck",
+    "dotenv",
+    "eslint",
+    "esno",
+    "lint-staged",
+    "picocolors",
+    "prettier",
+    "rimraf",
+    "tsdown",
+    "tsx",
+    "typescript",
+    "vitest",
+    "yaml"
+  ],
+  "depcheck": {
+    "dependencies": [],
+    "devDependencies": [
+      "rimraf",
+      "tsx",
+      "esno"
+    ],
+    "missing": {},
+    "using": {
+      "@antfu/eslint-config": [
+        "/Users/Simon/Github/agent/eslint.config.mjs"
+      ],
+      "eslint": [
+        "/Users/Simon/Github/agent/eslint.config.mjs",
+        "/Users/Simon/Github/agent/package.json"
+      ],
+      "bumpp": [
+        "/Users/Simon/Github/agent/package.json"
+      ],
+      "prettier": [
+        "/Users/Simon/Github/agent/package.json"
+      ],
+      "tsdown": [
+        "/Users/Simon/Github/agent/package.json",
+        "/Users/Simon/Github/agent/tsdown.config.ts"
+      ],
+      "typescript": [
+        "/Users/Simon/Github/agent/package.json"
+      ],
+      "vitest": [
+        "/Users/Simon/Github/agent/package.json",
+        "/Users/Simon/Github/agent/test/checker.test.ts",
+        "/Users/Simon/Github/agent/test/fixcmds.test.ts",
+        "/Users/Simon/Github/agent/test/index.test.ts",
+        "/Users/Simon/Github/agent/test/workspace.test.ts"
+      ],
+      "lint-staged": [
+        "/Users/Simon/Github/agent/package.json"
+      ],
+      "@sxzz/prettier-config": [
+        "/Users/Simon/Github/agent/package.json"
+      ],
+      "@types/node": [
+        "/Users/Simon/Github/agent/test/workspace.test.ts",
+        "/Users/Simon/Github/agent/src/index.ts",
+        "/Users/Simon/Github/agent/scripts/verifyCommit.ts"
+      ],
+      "picocolors": [
+        "/Users/Simon/Github/agent/src/index.ts",
+        "/Users/Simon/Github/agent/scripts/verifyCommit.ts"
+      ],
+      "dotenv": [
+        "/Users/Simon/Github/agent/src/index.ts"
+      ],
+      "yaml": [
+        "/Users/Simon/Github/agent/src/index.ts"
+      ],
+      "depcheck": [
+        "/Users/Simon/Github/agent/src/index.ts"
+      ]
+    },
+    "invalidFiles": {},
+    "invalidDirs": {}
+  },
+  "suggestions": [
+    {
+      "severity": "high",
+      "message": "Package 'depcheck' is declared in devDependencies but is imported in source files; move it to dependencies."
+    },
+    {
+      "severity": "high",
+      "message": "Package 'dotenv' is declared in devDependencies but is imported in source files; move it to dependencies."
+    },
+    {
+      "severity": "high",
+      "message": "Package 'picocolors' is declared in devDependencies but is imported in source files; move it to dependencies."
+    },
+    {
+      "severity": "high",
+      "message": "Package 'yaml' is declared in devDependencies but is imported in source files; move it to dependencies."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@babel/generator' appears with multiple versions in the lockfile (7.27.5, 7.28.3). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@babel/parser' appears with multiple versions in the lockfile (7.27.5, 7.28.4). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@babel/types' appears with multiple versions in the lockfile (7.27.6, 7.28.4). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@eslint-community/eslint-utils' appears with multiple versions in the lockfile (4.6.1, 4.7.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@eslint/core' appears with multiple versions in the lockfile (0.13.0, 0.14.0, 0.15.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@eslint/plugin-kit' appears with multiple versions in the lockfile (0.2.8, 0.3.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@humanwhocodes/retry' appears with multiple versions in the lockfile (0.3.0, 0.4.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@jridgewell/gen-mapping' appears with multiple versions in the lockfile (0.3.13, 0.3.8). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@jridgewell/trace-mapping' appears with multiple versions in the lockfile (0.3.25, 0.3.31). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@nodelib/fs.scandir' appears with multiple versions in the lockfile (2.1.4, 2.1.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@nodelib/fs.stat' appears with multiple versions in the lockfile (2.0.4, 2.0.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@nodelib/fs.walk' appears with multiple versions in the lockfile (1.2.6, 1.2.8). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@typescript-eslint/scope-manager' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@typescript-eslint/types' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@typescript-eslint/typescript-estree' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@typescript-eslint/utils' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package '@typescript-eslint/visitor-keys' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'ansi-regex' appears with multiple versions in the lockfile (5.0.1, 6.0.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'ansi-styles' appears with multiple versions in the lockfile (4.3.0, 6.2.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'ansis' appears with multiple versions in the lockfile (3.17.0, 4.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'argparse' appears with multiple versions in the lockfile (1.0.10, 2.0.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'brace-expansion' appears with multiple versions in the lockfile (1.1.11, 2.0.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'cac' appears with multiple versions in the lockfile (6.7.12, 6.7.14). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'chalk' appears with multiple versions in the lockfile (4.1.2, 5.3.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'confbox' appears with multiple versions in the lockfile (0.1.8, 0.2.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'cross-spawn' appears with multiple versions in the lockfile (7.0.3, 7.0.6). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'debug' appears with multiple versions in the lockfile (4.3.4, 4.4.0, 4.4.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'emoji-regex' appears with multiple versions in the lockfile (8.0.0, 9.2.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'esbuild' appears with multiple versions in the lockfile (0.14.38, 0.18.20). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'escape-string-regexp' appears with multiple versions in the lockfile (1.0.5, 4.0.0, 5.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'eslint-compat-utils' appears with multiple versions in the lockfile (0.5.1, 0.6.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'eslint-visitor-keys' appears with multiple versions in the lockfile (3.4.3, 4.2.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'espree' appears with multiple versions in the lockfile (10.3.0, 9.6.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'fast-glob' appears with multiple versions in the lockfile (3.2.11, 3.3.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'get-tsconfig' appears with multiple versions in the lockfile (4.10.0, 4.7.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'glob-parent' appears with multiple versions in the lockfile (5.1.2, 6.0.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'globals' appears with multiple versions in the lockfile (14.0.0, 15.15.0, 16.2.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'ignore' appears with multiple versions in the lockfile (5.3.2, 7.0.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'is-fullwidth-code-point' appears with multiple versions in the lockfile (3.0.0, 4.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'js-yaml' appears with multiple versions in the lockfile (3.14.1, 4.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'jsesc' appears with multiple versions in the lockfile (3.0.2, 3.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'kleur' appears with multiple versions in the lockfile (3.0.3, 4.1.4). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'local-pkg' appears with multiple versions in the lockfile (0.4.1, 1.1.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'micromatch' appears with multiple versions in the lockfile (4.0.4, 4.0.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'mimic-fn' appears with multiple versions in the lockfile (2.1.0, 4.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'minimatch' appears with multiple versions in the lockfile (3.1.2, 7.4.6, 9.0.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'ms' appears with multiple versions in the lockfile (2.1.2, 2.1.3). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'nanoid' appears with multiple versions in the lockfile (3.3.4, 3.3.7). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'onetime' appears with multiple versions in the lockfile (5.1.2, 6.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'path-key' appears with multiple versions in the lockfile (3.1.1, 4.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'picomatch' appears with multiple versions in the lockfile (2.3.0, 2.3.1, 4.0.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'pkg-types' appears with multiple versions in the lockfile (1.3.1, 2.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'postcss' appears with multiple versions in the lockfile (8.4.13, 8.4.35). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'readdirp' appears with multiple versions in the lockfile (3.6.0, 4.1.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'resolve-from' appears with multiple versions in the lockfile (4.0.0, 5.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'semver' appears with multiple versions in the lockfile (7.3.7, 7.7.1, 7.7.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'string-argv' appears with multiple versions in the lockfile (0.3.1, 0.3.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'string-width' appears with multiple versions in the lockfile (4.2.3, 5.1.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'strip-ansi' appears with multiple versions in the lockfile (6.0.1, 7.0.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'tslib' appears with multiple versions in the lockfile (2.7.0, 2.8.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'which' appears with multiple versions in the lockfile (1.3.1, 2.0.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'wrap-ansi' appears with multiple versions in the lockfile (7.0.0, 8.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    },
+    {
+      "severity": "info",
+      "message": "Package 'yaml' appears with multiple versions in the lockfile (1.10.2, 2.3.1, 2.8.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate."
+    }
+  ],
+  "pkg": {
+    "name": "depscout",
+    "type": "module",
+    "version": "0.0.1",
+    "description": "DepScout — 自动检测并生成修复命令的 Node 依赖健康检查工具，支持 pnpm / npm / yarn，输出 Markdown/JSON 报告并提供可选 AI 建议。",
+    "author": "Simon He",
+    "license": "MIT",
+    "funding": "https://github.com/sponsors/Simon-He95",
+    "homepage": "https://github.com/Simon-He95/agent#readme",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Simon-He95/agent.git"
+    },
+    "bugs": "https://github.com/Simon-He95/agent/issues",
+    "sideEffects": false,
+    "exports": {
+      ".": {
+        "import": "./dist/index.js",
+        "require": "./dist/index.cjs"
+      }
+    },
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "typesVersions": {
+      "*": {
+        "*": [
+          "./dist/*",
+          "./dist/index.d.ts"
+        ]
+      }
+    },
+    "bin": {
+      "run": "./cli.mjs"
+    },
+    "files": [
+      "dist"
+    ],
+    "scripts": {
+      "build": "tsdown",
+      "dev": "npm run build -- --watch src",
+      "format": "prettier --cache --write .",
+      "lint": "eslint . --cache",
+      "lint:fix": "pnpm run lint --fix",
+      "prepublishOnly": "nr build",
+      "release": "bumpp && npm publish",
+      "start": "esno src/index.ts --format=pretty --out=./logs/agent.log.md",
+      "test": "vitest",
+      "apply-fixes": "node ./scripts/apply-depfixes.mjs",
+      "typecheck": "tsc --noEmit"
+    },
+    "devDependencies": {
+      "@antfu/eslint-config": "^4.14.1",
+      "@sxzz/prettier-config": "^2.2.1",
+      "@types/node": "^18.19.111",
+      "bumpp": "^8.2.1",
+      "depcheck": "^1.4.7",
+      "dotenv": "^17.2.2",
+      "eslint": "^9.28.0",
+      "lint-staged": "^13.3.0",
+      "picocolors": "^1.1.1",
+      "prettier": "^3.5.3",
+      "rimraf": "^3.0.2",
+      "tsdown": "^0.9.9",
+      "tsx": "^3.14.0",
+      "esno": "^3.6.0",
+      "typescript": "^4.9.5",
+      "vitest": "^0.15.2",
+      "yaml": "^2.2.1"
+    },
+    "keywords": [
+      "depscout",
+      "dependency-checker",
+      "pnpm",
+      "npm",
+      "yarn",
+      "dependency-health",
+      "depcheck"
+    ],
+    "lint-staged": {
+      "*": [
+        "prettier --write --cache --ignore-unknown"
+      ],
+      "*.{vue,js,ts,jsx,tsx,md,json}": "eslint --fix"
+    },
+    "prettier": "@sxzz/prettier-config"
+  },
+  "fixCommands": [
+    {
+      "type": "move-to-deps",
+      "pkg": "depcheck",
+      "command": "pnpm remove depcheck && pnpm add depcheck",
+      "note": "Move to dependencies"
+    },
+    {
+      "type": "move-to-deps",
+      "pkg": "dotenv",
+      "command": "pnpm remove dotenv && pnpm add dotenv",
+      "note": "Move to dependencies"
+    },
+    {
+      "type": "move-to-deps",
+      "pkg": "picocolors",
+      "command": "pnpm remove picocolors && pnpm add picocolors",
+      "note": "Move to dependencies"
+    },
+    {
+      "type": "move-to-deps",
+      "pkg": "yaml",
+      "command": "pnpm remove yaml && pnpm add yaml",
+      "note": "Move to dependencies"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@babel/generator",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@babel/generator",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@babel/parser",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@babel/parser",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@babel/types",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@babel/types",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@eslint-community/eslint-utils",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@eslint-community/eslint-utils",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@eslint/core",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@eslint/core",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@eslint/plugin-kit",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@eslint/plugin-kit",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@humanwhocodes/retry",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@humanwhocodes/retry",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@jridgewell/gen-mapping",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@jridgewell/gen-mapping",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@jridgewell/trace-mapping",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@jridgewell/trace-mapping",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@nodelib/fs.scandir",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@nodelib/fs.scandir",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@nodelib/fs.stat",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@nodelib/fs.stat",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@nodelib/fs.walk",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@nodelib/fs.walk",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@typescript-eslint/scope-manager",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@typescript-eslint/scope-manager",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@typescript-eslint/types",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@typescript-eslint/types",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@typescript-eslint/typescript-estree",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@typescript-eslint/typescript-estree",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@typescript-eslint/utils",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@typescript-eslint/utils",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "@typescript-eslint/visitor-keys",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "@typescript-eslint/visitor-keys",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "ansi-regex",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "ansi-regex",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "ansi-styles",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "ansi-styles",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "ansis",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "ansis",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "argparse",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "argparse",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "brace-expansion",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "brace-expansion",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "cac",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "cac",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "chalk",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "chalk",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "confbox",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "confbox",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "cross-spawn",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "cross-spawn",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "debug",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "debug",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "emoji-regex",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "emoji-regex",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "esbuild",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "esbuild",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "escape-string-regexp",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "escape-string-regexp",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "eslint-compat-utils",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "eslint-compat-utils",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "eslint-visitor-keys",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "eslint-visitor-keys",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "espree",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "espree",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "fast-glob",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "fast-glob",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "get-tsconfig",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "get-tsconfig",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "glob-parent",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "glob-parent",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "globals",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "globals",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "ignore",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "ignore",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "is-fullwidth-code-point",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "is-fullwidth-code-point",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "js-yaml",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "js-yaml",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "jsesc",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "jsesc",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "kleur",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "kleur",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "local-pkg",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "local-pkg",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "micromatch",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "micromatch",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "mimic-fn",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "mimic-fn",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "minimatch",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "minimatch",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "ms",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "ms",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "nanoid",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "nanoid",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "onetime",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "onetime",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "path-key",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "path-key",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "picomatch",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "picomatch",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "pkg-types",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "pkg-types",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "postcss",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "postcss",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "readdirp",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "readdirp",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "resolve-from",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "resolve-from",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "semver",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "semver",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "string-argv",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "string-argv",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "string-width",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "string-width",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "strip-ansi",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "strip-ansi",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "tslib",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "tslib",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "which",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "which",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "wrap-ansi",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "wrap-ansi",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    },
+    {
+      "type": "manual-peer",
+      "pkg": "yaml",
+      "note": "Consider moving to peerDependencies (edit package.json)"
+    },
+    {
+      "type": "manual-dup",
+      "pkg": "yaml",
+      "note": "Align versions or dedupe using resolutions/overrides"
+    }
+  ]
+}

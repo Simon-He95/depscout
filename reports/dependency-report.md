@@ -1,0 +1,279 @@
+# Dependency Report
+
+## Summary
+- declared: 17
+- used: 11
+- ghost (missing): 3
+- duplicate declared: 0
+- packages with multiple versions: 63
+
+## Missing / Ghost Dependencies
+- express
+- lodash
+- vue
+
+## Packages with multiple versions
+- @babel/generator: 7.27.5, 7.28.3
+- @babel/parser: 7.27.5, 7.28.4
+- @babel/types: 7.27.6, 7.28.4
+- @eslint-community/eslint-utils: 4.6.1, 4.7.0
+- @eslint/core: 0.13.0, 0.14.0, 0.15.0
+- @eslint/plugin-kit: 0.2.8, 0.3.2
+- @humanwhocodes/retry: 0.3.0, 0.4.2
+- @jridgewell/gen-mapping: 0.3.13, 0.3.8
+- @jridgewell/trace-mapping: 0.3.25, 0.3.31
+- @nodelib/fs.scandir: 2.1.4, 2.1.5
+- @nodelib/fs.stat: 2.0.4, 2.0.5
+- @nodelib/fs.walk: 1.2.6, 1.2.8
+- @typescript-eslint/scope-manager: 8.31.0, 8.34.0
+- @typescript-eslint/types: 8.31.0, 8.34.0
+- @typescript-eslint/typescript-estree: 8.31.0, 8.34.0
+- @typescript-eslint/utils: 8.31.0, 8.34.0
+- @typescript-eslint/visitor-keys: 8.31.0, 8.34.0
+- ansi-regex: 5.0.1, 6.0.1
+- ansi-styles: 4.3.0, 6.2.1
+- ansis: 3.17.0, 4.1.0
+- argparse: 1.0.10, 2.0.1
+- brace-expansion: 1.1.11, 2.0.1
+- cac: 6.7.12, 6.7.14
+- chalk: 4.1.2, 5.3.0
+- confbox: 0.1.8, 0.2.2
+- cross-spawn: 7.0.3, 7.0.6
+- debug: 4.3.4, 4.4.0, 4.4.1
+- emoji-regex: 8.0.0, 9.2.2
+- esbuild: 0.14.38, 0.18.20
+- escape-string-regexp: 1.0.5, 4.0.0, 5.0.0
+- eslint-compat-utils: 0.5.1, 0.6.5
+- eslint-visitor-keys: 3.4.3, 4.2.0
+- espree: 10.3.0, 9.6.1
+- fast-glob: 3.2.11, 3.3.2
+- get-tsconfig: 4.10.0, 4.7.2
+- glob-parent: 5.1.2, 6.0.2
+- globals: 14.0.0, 15.15.0, 16.2.0
+- ignore: 5.3.2, 7.0.5
+- is-fullwidth-code-point: 3.0.0, 4.0.0
+- js-yaml: 3.14.1, 4.1.0
+- jsesc: 3.0.2, 3.1.0
+- kleur: 3.0.3, 4.1.4
+- local-pkg: 0.4.1, 1.1.1
+- micromatch: 4.0.4, 4.0.5
+- mimic-fn: 2.1.0, 4.0.0
+- minimatch: 3.1.2, 7.4.6, 9.0.5
+- ms: 2.1.2, 2.1.3
+- nanoid: 3.3.4, 3.3.7
+- onetime: 5.1.2, 6.0.0
+- path-key: 3.1.1, 4.0.0
+- picomatch: 2.3.0, 2.3.1, 4.0.2
+- pkg-types: 1.3.1, 2.1.0
+- postcss: 8.4.13, 8.4.35
+- readdirp: 3.6.0, 4.1.2
+- resolve-from: 4.0.0, 5.0.0
+- semver: 7.3.7, 7.7.1, 7.7.2
+- string-argv: 0.3.1, 0.3.2
+- string-width: 4.2.3, 5.1.2
+- strip-ansi: 6.0.1, 7.0.1
+- tslib: 2.7.0, 2.8.1
+- which: 1.3.1, 2.0.2
+- wrap-ansi: 7.0.0, 8.1.0
+- yaml: 1.10.2, 2.3.1, 2.8.0
+
+## Suggestions
+- high: Package 'depcheck' is declared in devDependencies but is imported in source files; move it to dependencies.
+- high: Package 'dotenv' is declared in devDependencies but is imported in source files; move it to dependencies.
+- high: Package 'picocolors' is declared in devDependencies but is imported in source files; move it to dependencies.
+- high: Package 'yaml' is declared in devDependencies but is imported in source files; move it to dependencies.
+- info: Package '@babel/generator' appears with multiple versions in the lockfile (7.27.5, 7.28.3). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@babel/parser' appears with multiple versions in the lockfile (7.27.5, 7.28.4). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@babel/types' appears with multiple versions in the lockfile (7.27.6, 7.28.4). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@eslint-community/eslint-utils' appears with multiple versions in the lockfile (4.6.1, 4.7.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@eslint/core' appears with multiple versions in the lockfile (0.13.0, 0.14.0, 0.15.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@eslint/plugin-kit' appears with multiple versions in the lockfile (0.2.8, 0.3.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@humanwhocodes/retry' appears with multiple versions in the lockfile (0.3.0, 0.4.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@jridgewell/gen-mapping' appears with multiple versions in the lockfile (0.3.13, 0.3.8). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@jridgewell/trace-mapping' appears with multiple versions in the lockfile (0.3.25, 0.3.31). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@nodelib/fs.scandir' appears with multiple versions in the lockfile (2.1.4, 2.1.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@nodelib/fs.stat' appears with multiple versions in the lockfile (2.0.4, 2.0.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@nodelib/fs.walk' appears with multiple versions in the lockfile (1.2.6, 1.2.8). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@typescript-eslint/scope-manager' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@typescript-eslint/types' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@typescript-eslint/typescript-estree' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@typescript-eslint/utils' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package '@typescript-eslint/visitor-keys' appears with multiple versions in the lockfile (8.31.0, 8.34.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'ansi-regex' appears with multiple versions in the lockfile (5.0.1, 6.0.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'ansi-styles' appears with multiple versions in the lockfile (4.3.0, 6.2.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'ansis' appears with multiple versions in the lockfile (3.17.0, 4.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'argparse' appears with multiple versions in the lockfile (1.0.10, 2.0.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'brace-expansion' appears with multiple versions in the lockfile (1.1.11, 2.0.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'cac' appears with multiple versions in the lockfile (6.7.12, 6.7.14). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'chalk' appears with multiple versions in the lockfile (4.1.2, 5.3.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'confbox' appears with multiple versions in the lockfile (0.1.8, 0.2.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'cross-spawn' appears with multiple versions in the lockfile (7.0.3, 7.0.6). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'debug' appears with multiple versions in the lockfile (4.3.4, 4.4.0, 4.4.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'emoji-regex' appears with multiple versions in the lockfile (8.0.0, 9.2.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'esbuild' appears with multiple versions in the lockfile (0.14.38, 0.18.20). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'escape-string-regexp' appears with multiple versions in the lockfile (1.0.5, 4.0.0, 5.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'eslint-compat-utils' appears with multiple versions in the lockfile (0.5.1, 0.6.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'eslint-visitor-keys' appears with multiple versions in the lockfile (3.4.3, 4.2.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'espree' appears with multiple versions in the lockfile (10.3.0, 9.6.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'fast-glob' appears with multiple versions in the lockfile (3.2.11, 3.3.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'get-tsconfig' appears with multiple versions in the lockfile (4.10.0, 4.7.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'glob-parent' appears with multiple versions in the lockfile (5.1.2, 6.0.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'globals' appears with multiple versions in the lockfile (14.0.0, 15.15.0, 16.2.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'ignore' appears with multiple versions in the lockfile (5.3.2, 7.0.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'is-fullwidth-code-point' appears with multiple versions in the lockfile (3.0.0, 4.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'js-yaml' appears with multiple versions in the lockfile (3.14.1, 4.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'jsesc' appears with multiple versions in the lockfile (3.0.2, 3.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'kleur' appears with multiple versions in the lockfile (3.0.3, 4.1.4). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'local-pkg' appears with multiple versions in the lockfile (0.4.1, 1.1.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'micromatch' appears with multiple versions in the lockfile (4.0.4, 4.0.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'mimic-fn' appears with multiple versions in the lockfile (2.1.0, 4.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'minimatch' appears with multiple versions in the lockfile (3.1.2, 7.4.6, 9.0.5). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'ms' appears with multiple versions in the lockfile (2.1.2, 2.1.3). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'nanoid' appears with multiple versions in the lockfile (3.3.4, 3.3.7). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'onetime' appears with multiple versions in the lockfile (5.1.2, 6.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'path-key' appears with multiple versions in the lockfile (3.1.1, 4.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'picomatch' appears with multiple versions in the lockfile (2.3.0, 2.3.1, 4.0.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'pkg-types' appears with multiple versions in the lockfile (1.3.1, 2.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'postcss' appears with multiple versions in the lockfile (8.4.13, 8.4.35). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'readdirp' appears with multiple versions in the lockfile (3.6.0, 4.1.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'resolve-from' appears with multiple versions in the lockfile (4.0.0, 5.0.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'semver' appears with multiple versions in the lockfile (7.3.7, 7.7.1, 7.7.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'string-argv' appears with multiple versions in the lockfile (0.3.1, 0.3.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'string-width' appears with multiple versions in the lockfile (4.2.3, 5.1.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'strip-ansi' appears with multiple versions in the lockfile (6.0.1, 7.0.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'tslib' appears with multiple versions in the lockfile (2.7.0, 2.8.1). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'which' appears with multiple versions in the lockfile (1.3.1, 2.0.2). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'wrap-ansi' appears with multiple versions in the lockfile (7.0.0, 8.1.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+- info: Package 'yaml' appears with multiple versions in the lockfile (1.10.2, 2.3.1, 2.8.0). This can lead to duplicate bundles or multiple runtime copies; consider aligning versions or using peerDependencies where appropriate.
+
+## Fix Commands
+- pnpm remove depcheck && pnpm add depcheck  # Move to dependencies
+- pnpm remove dotenv && pnpm add dotenv  # Move to dependencies
+- pnpm remove picocolors && pnpm add picocolors  # Move to dependencies
+- pnpm remove yaml && pnpm add yaml  # Move to dependencies
+- manual-peer @babel/generator: Consider moving to peerDependencies (edit package.json)
+- manual-dup @babel/generator: Align versions or dedupe using resolutions/overrides
+- manual-peer @babel/parser: Consider moving to peerDependencies (edit package.json)
+- manual-dup @babel/parser: Align versions or dedupe using resolutions/overrides
+- manual-peer @babel/types: Consider moving to peerDependencies (edit package.json)
+- manual-dup @babel/types: Align versions or dedupe using resolutions/overrides
+- manual-peer @eslint-community/eslint-utils: Consider moving to peerDependencies (edit package.json)
+- manual-dup @eslint-community/eslint-utils: Align versions or dedupe using resolutions/overrides
+- manual-peer @eslint/core: Consider moving to peerDependencies (edit package.json)
+- manual-dup @eslint/core: Align versions or dedupe using resolutions/overrides
+- manual-peer @eslint/plugin-kit: Consider moving to peerDependencies (edit package.json)
+- manual-dup @eslint/plugin-kit: Align versions or dedupe using resolutions/overrides
+- manual-peer @humanwhocodes/retry: Consider moving to peerDependencies (edit package.json)
+- manual-dup @humanwhocodes/retry: Align versions or dedupe using resolutions/overrides
+- manual-peer @jridgewell/gen-mapping: Consider moving to peerDependencies (edit package.json)
+- manual-dup @jridgewell/gen-mapping: Align versions or dedupe using resolutions/overrides
+- manual-peer @jridgewell/trace-mapping: Consider moving to peerDependencies (edit package.json)
+- manual-dup @jridgewell/trace-mapping: Align versions or dedupe using resolutions/overrides
+- manual-peer @nodelib/fs.scandir: Consider moving to peerDependencies (edit package.json)
+- manual-dup @nodelib/fs.scandir: Align versions or dedupe using resolutions/overrides
+- manual-peer @nodelib/fs.stat: Consider moving to peerDependencies (edit package.json)
+- manual-dup @nodelib/fs.stat: Align versions or dedupe using resolutions/overrides
+- manual-peer @nodelib/fs.walk: Consider moving to peerDependencies (edit package.json)
+- manual-dup @nodelib/fs.walk: Align versions or dedupe using resolutions/overrides
+- manual-peer @typescript-eslint/scope-manager: Consider moving to peerDependencies (edit package.json)
+- manual-dup @typescript-eslint/scope-manager: Align versions or dedupe using resolutions/overrides
+- manual-peer @typescript-eslint/types: Consider moving to peerDependencies (edit package.json)
+- manual-dup @typescript-eslint/types: Align versions or dedupe using resolutions/overrides
+- manual-peer @typescript-eslint/typescript-estree: Consider moving to peerDependencies (edit package.json)
+- manual-dup @typescript-eslint/typescript-estree: Align versions or dedupe using resolutions/overrides
+- manual-peer @typescript-eslint/utils: Consider moving to peerDependencies (edit package.json)
+- manual-dup @typescript-eslint/utils: Align versions or dedupe using resolutions/overrides
+- manual-peer @typescript-eslint/visitor-keys: Consider moving to peerDependencies (edit package.json)
+- manual-dup @typescript-eslint/visitor-keys: Align versions or dedupe using resolutions/overrides
+- manual-peer ansi-regex: Consider moving to peerDependencies (edit package.json)
+- manual-dup ansi-regex: Align versions or dedupe using resolutions/overrides
+- manual-peer ansi-styles: Consider moving to peerDependencies (edit package.json)
+- manual-dup ansi-styles: Align versions or dedupe using resolutions/overrides
+- manual-peer ansis: Consider moving to peerDependencies (edit package.json)
+- manual-dup ansis: Align versions or dedupe using resolutions/overrides
+- manual-peer argparse: Consider moving to peerDependencies (edit package.json)
+- manual-dup argparse: Align versions or dedupe using resolutions/overrides
+- manual-peer brace-expansion: Consider moving to peerDependencies (edit package.json)
+- manual-dup brace-expansion: Align versions or dedupe using resolutions/overrides
+- manual-peer cac: Consider moving to peerDependencies (edit package.json)
+- manual-dup cac: Align versions or dedupe using resolutions/overrides
+- manual-peer chalk: Consider moving to peerDependencies (edit package.json)
+- manual-dup chalk: Align versions or dedupe using resolutions/overrides
+- manual-peer confbox: Consider moving to peerDependencies (edit package.json)
+- manual-dup confbox: Align versions or dedupe using resolutions/overrides
+- manual-peer cross-spawn: Consider moving to peerDependencies (edit package.json)
+- manual-dup cross-spawn: Align versions or dedupe using resolutions/overrides
+- manual-peer debug: Consider moving to peerDependencies (edit package.json)
+- manual-dup debug: Align versions or dedupe using resolutions/overrides
+- manual-peer emoji-regex: Consider moving to peerDependencies (edit package.json)
+- manual-dup emoji-regex: Align versions or dedupe using resolutions/overrides
+- manual-peer esbuild: Consider moving to peerDependencies (edit package.json)
+- manual-dup esbuild: Align versions or dedupe using resolutions/overrides
+- manual-peer escape-string-regexp: Consider moving to peerDependencies (edit package.json)
+- manual-dup escape-string-regexp: Align versions or dedupe using resolutions/overrides
+- manual-peer eslint-compat-utils: Consider moving to peerDependencies (edit package.json)
+- manual-dup eslint-compat-utils: Align versions or dedupe using resolutions/overrides
+- manual-peer eslint-visitor-keys: Consider moving to peerDependencies (edit package.json)
+- manual-dup eslint-visitor-keys: Align versions or dedupe using resolutions/overrides
+- manual-peer espree: Consider moving to peerDependencies (edit package.json)
+- manual-dup espree: Align versions or dedupe using resolutions/overrides
+- manual-peer fast-glob: Consider moving to peerDependencies (edit package.json)
+- manual-dup fast-glob: Align versions or dedupe using resolutions/overrides
+- manual-peer get-tsconfig: Consider moving to peerDependencies (edit package.json)
+- manual-dup get-tsconfig: Align versions or dedupe using resolutions/overrides
+- manual-peer glob-parent: Consider moving to peerDependencies (edit package.json)
+- manual-dup glob-parent: Align versions or dedupe using resolutions/overrides
+- manual-peer globals: Consider moving to peerDependencies (edit package.json)
+- manual-dup globals: Align versions or dedupe using resolutions/overrides
+- manual-peer ignore: Consider moving to peerDependencies (edit package.json)
+- manual-dup ignore: Align versions or dedupe using resolutions/overrides
+- manual-peer is-fullwidth-code-point: Consider moving to peerDependencies (edit package.json)
+- manual-dup is-fullwidth-code-point: Align versions or dedupe using resolutions/overrides
+- manual-peer js-yaml: Consider moving to peerDependencies (edit package.json)
+- manual-dup js-yaml: Align versions or dedupe using resolutions/overrides
+- manual-peer jsesc: Consider moving to peerDependencies (edit package.json)
+- manual-dup jsesc: Align versions or dedupe using resolutions/overrides
+- manual-peer kleur: Consider moving to peerDependencies (edit package.json)
+- manual-dup kleur: Align versions or dedupe using resolutions/overrides
+- manual-peer local-pkg: Consider moving to peerDependencies (edit package.json)
+- manual-dup local-pkg: Align versions or dedupe using resolutions/overrides
+- manual-peer micromatch: Consider moving to peerDependencies (edit package.json)
+- manual-dup micromatch: Align versions or dedupe using resolutions/overrides
+- manual-peer mimic-fn: Consider moving to peerDependencies (edit package.json)
+- manual-dup mimic-fn: Align versions or dedupe using resolutions/overrides
+- manual-peer minimatch: Consider moving to peerDependencies (edit package.json)
+- manual-dup minimatch: Align versions or dedupe using resolutions/overrides
+- manual-peer ms: Consider moving to peerDependencies (edit package.json)
+- manual-dup ms: Align versions or dedupe using resolutions/overrides
+- manual-peer nanoid: Consider moving to peerDependencies (edit package.json)
+- manual-dup nanoid: Align versions or dedupe using resolutions/overrides
+- manual-peer onetime: Consider moving to peerDependencies (edit package.json)
+- manual-dup onetime: Align versions or dedupe using resolutions/overrides
+- manual-peer path-key: Consider moving to peerDependencies (edit package.json)
+- manual-dup path-key: Align versions or dedupe using resolutions/overrides
+- manual-peer picomatch: Consider moving to peerDependencies (edit package.json)
+- manual-dup picomatch: Align versions or dedupe using resolutions/overrides
+- manual-peer pkg-types: Consider moving to peerDependencies (edit package.json)
+- manual-dup pkg-types: Align versions or dedupe using resolutions/overrides
+- manual-peer postcss: Consider moving to peerDependencies (edit package.json)
+- manual-dup postcss: Align versions or dedupe using resolutions/overrides
+- manual-peer readdirp: Consider moving to peerDependencies (edit package.json)
+- manual-dup readdirp: Align versions or dedupe using resolutions/overrides
+- manual-peer resolve-from: Consider moving to peerDependencies (edit package.json)
+- manual-dup resolve-from: Align versions or dedupe using resolutions/overrides
+- manual-peer semver: Consider moving to peerDependencies (edit package.json)
+- manual-dup semver: Align versions or dedupe using resolutions/overrides
+- manual-peer string-argv: Consider moving to peerDependencies (edit package.json)
+- manual-dup string-argv: Align versions or dedupe using resolutions/overrides
+- manual-peer string-width: Consider moving to peerDependencies (edit package.json)
+- manual-dup string-width: Align versions or dedupe using resolutions/overrides
+- manual-peer strip-ansi: Consider moving to peerDependencies (edit package.json)
+- manual-dup strip-ansi: Align versions or dedupe using resolutions/overrides
+- manual-peer tslib: Consider moving to peerDependencies (edit package.json)
+- manual-dup tslib: Align versions or dedupe using resolutions/overrides
+- manual-peer which: Consider moving to peerDependencies (edit package.json)
+- manual-dup which: Align versions or dedupe using resolutions/overrides
+- manual-peer wrap-ansi: Consider moving to peerDependencies (edit package.json)
+- manual-dup wrap-ansi: Align versions or dedupe using resolutions/overrides
+- manual-peer yaml: Consider moving to peerDependencies (edit package.json)
+- manual-dup yaml: Align versions or dedupe using resolutions/overrides

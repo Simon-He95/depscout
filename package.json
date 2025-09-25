@@ -1,0 +1,87 @@
+{
+  "name": "depscout",
+  "type": "module",
+  "version": "0.0.1",
+  "description": "DepScout — 自动检测并生成修复命令的 Node 依赖健康检查工具，支持 pnpm / npm / yarn，输出 Markdown/JSON 报告并提供可选 AI 建议。",
+  "author": "Simon He",
+  "license": "MIT",
+  "funding": "https://github.com/sponsors/Simon-He95",
+  "homepage": "https://github.com/Simon-He95/agent#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Simon-He95/agent.git"
+  },
+  "bugs": "https://github.com/Simon-He95/agent/issues",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "typesVersions": {
+    "*": {
+      "*": [
+        "./dist/*",
+        "./dist/index.d.ts"
+      ]
+    }
+  },
+  "bin": {
+    "run": "./cli.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "npm run build -- --watch src",
+    "format": "prettier --cache --write .",
+    "lint": "eslint . --cache",
+    "lint:fix": "pnpm run lint --fix",
+    "prepublishOnly": "nr build",
+    "release": "bumpp && npm publish",
+    "start": "esno src/index.ts --format=pretty --out=./logs/agent.log.md",
+    "test": "vitest",
+    "apply-fixes": "node ./scripts/apply-depfixes.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^4.14.1",
+    "@sxzz/prettier-config": "^2.2.1",
+    "@types/node": "^18.19.111",
+    "bumpp": "^8.2.1",
+    "depcheck": "^1.4.7",
+    "dotenv": "^17.2.2",
+    "eslint": "^9.28.0",
+    "lint-staged": "^13.3.0",
+    "picocolors": "^1.1.1",
+    "prettier": "^3.5.3",
+    "rimraf": "^3.0.2",
+    "tsdown": "^0.9.9",
+    "tsx": "^3.14.0",
+    "esno": "^3.6.0",
+    "typescript": "^4.9.5",
+    "vitest": "^0.15.2",
+    "yaml": "^2.2.1"
+  },
+  "keywords": [
+    "depscout",
+    "dependency-checker",
+    "pnpm",
+    "npm",
+    "yarn",
+    "dependency-health",
+    "depcheck"
+  ],
+  "lint-staged": {
+    "*": [
+      "prettier --write --cache --ignore-unknown"
+    ],
+    "*.{vue,js,ts,jsx,tsx,md,json}": "eslint --fix"
+  },
+  "prettier": "@sxzz/prettier-config"
+}
